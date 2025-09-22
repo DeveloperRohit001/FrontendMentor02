@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+
+  <title>Frontend Mentor | Blog preview card</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      font-family: "Roboto", sans-serif;
+      font-optical-sizing: auto;
+      font-weight: 400;
+      /* font-style: normal; */
+      font-variation-settings:
+        "wdth" 100;
+    }
+
+    .container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 11vh;
+    }
+
+    .yellow {
+      background-color: hsl(47, 88%, 63%);
+      height: 80vh;
+      width: 80vw;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .yellow-box {
+      height: 58vh;
+      width: 20vw;
+      border: 1px solid black;
+      background-color: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow:10px 10px;
+    }
+
+    .yellow-box-img img {
+      height: 25vh;
+      border-radius: 10px;
+    }
+
+    .yellow-box-learning {
+      margin-top: 10px;
+    }
+
+    .yellow-box-learning a {
+      background-color: hsl(47, 88%, 63%);
+      text-decoration: none;
+      color: black;
+      font-size: 10px;
+      padding: 5px;
+      font-weight: bold;
+      border-radius: 3px;
+    }
+
+    .published {
+      color: hsl(0, 0%, 7%);
+      font-size: 10px;
+      margin-top: 15px;
+    }
+
+    .published span {
+      font-weight: 950;
+      opacity: 0.7;
+    }
+
+    .heading {
+      margin-top: 8px;
+      font-size: 14px;
+      font-weight: bolder;
+    }
+
+    .paragraph span {
+      font-size: 12px;
+      color: hsl(0, 0%, 42%);
+    }
+    .favicon{
+      display:flex;
+      align-items: center;
+      justify-content: left;
+    }
+    .favicon .img img{
+      height:40px;
+      margin-top:10px;
+    }
+  .favicon .name{
+    font-size: 12px;
+    font-weight: bold;
+    padding: 10px;
+  }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="yellow">
+      <div class="yellow-box">
+        <div class="yellow-box-img">
+          <img src="assets/images/illustration-article.svg" alt="">
+        </div>
+        <div class="yellow-box-learning">
+          <a href="#">Learning</a>
+        </div>
+        <div class="published">
+          <span>Published 21 Dec 2023</span>
+        </div>
+        <div class="heading">
+          HTML & CSS Foundation
+        </div>
+        <div class="paragraph">
+          <span>These languages are the backbone of every website. defining structure content and presentation.</span>
+        </div>
+        <div class="favicon">
+          <span class="img"><img src="assets/images/image-avatar.webp"></span>
+          <span class="name">Greg Hooper</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+
+</html>
